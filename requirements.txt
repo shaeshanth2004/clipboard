@@ -1,0 +1,6 @@
+pystray>=0.19.5
+Pillow>=10.0.0
+customtkinter>=5.2.2
+keyboard>=0.13.5
+pywin32>=306
+psycopg2-binary>=2.9.9
